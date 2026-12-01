@@ -2,10 +2,10 @@
   "twitchLive": "auto",
   "toyDrive": {
     "goal": 100,
-    "raised": 0,
+    "raised": 10,
     "driveUrl": "https://toysfortots.donordrive.com/participants/Forever-Priests",
     "status": "",
-    "updated": "Nov 23, 2026",
+    "updated": "Nov 30, 2026",
     "photos": []
   }
 }
