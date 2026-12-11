@@ -1,3 +1,5 @@
+import { articlePage } from './seo-articles.js';
+
 // Forever Priests site worker.
 // Serves the website files, and handles newsletter signups at /api/subscribe
 // by adding the email to the EmailOctopus list.
@@ -65,6 +67,8 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/subscribe') return subscribe(request, env);
+    const article = await articlePage(request, env);
+    if (article) return article;
     return env.ASSETS.fetch(request);
   },
 };
