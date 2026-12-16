@@ -656,10 +656,6 @@ html.modal-open body{position:fixed;left:0;right:0;width:100%}
 .td-btn{display:inline-flex;align-items:center;padding:12px 18px;border-radius:12px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;background:var(--gold);color:#111;transition:filter .15s}
 .td-btn:hover{filter:brightness(1.1)}.td-btn.is-off{background:rgba(var(--line-rgb),1);color:#9ca3af;pointer-events:none}
 .td-n{flex:none;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(var(--g-rgb),.15);border:1px solid rgba(var(--g-rgb),.5);color:var(--gold);font-size:12px;font-weight:800}
-.td-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-.td-photos figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(var(--line-rgb),1);background:var(--card)}
-.td-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.td-photos figcaption{padding:8px 10px;font-size:12px;color:#d1d5db}
 .mp-tip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px;padding:10px 14px;border-radius:12px;border:1px dashed rgba(var(--g-rgb),.35);font-size:12px;color:#9ca3af;text-align:center}
 .mp-tip a{color:var(--gold);font-weight:800}.mp-tip a:hover{text-decoration:underline}
 /* ===== end Toy drive ===== */
@@ -2654,6 +2650,22 @@ html.modal-open body{position:fixed;left:0;right:0;width:100%}
         <p class="text-gray-400 text-sm mt-2">Every staff, mace, dagger and off-hand with caster stats that a Priest can use in WoW Forever. Data as of Nov 23, 2026 (game build 1.60.1). Uncommon (green) quality and up. Pure melee weapons, items locked to other classes, and rewards from other classes' quests are left out.</p>
     </div>
 
+    <div id="staves-faq" class="bg-cardBg border border-wowGold/30 rounded-2xl p-6 space-y-4 shadow-lg scroll-mt-24">
+        <h2 class="font-header text-xl font-bold text-wowGold flex items-center gap-2"><i class="fa-solid fa-staff-snake"></i> Can Priests Use Staves?</h2>
+        <p class="text-sm text-gray-300 leading-relaxed"><strong class="text-white">Yes.</strong> Priests can use two-handed staves in WoW Forever, which uses the Classic weapon skill system, but you don't start with the skill. You have to learn <strong class="text-white">Staves</strong> from a Weapon Master in a capital city first. Until you do, a staff won't equip.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs text-gray-300">
+            <div class="bg-darkBg border border-cardBorder rounded-xl p-4"><b class="block text-white text-[11px] uppercase tracking-wider mb-1">Cost</b>10 silver</div>
+            <div class="bg-darkBg border border-cardBorder rounded-xl p-4"><b class="block text-white text-[11px] uppercase tracking-wider mb-1">Alliance</b>Woo Ping (Stormwind, Trade District, inside Weller's Arsenal)<br>Ilyenia Moonfire (Darnassus, Warrior's Terrace)</div>
+            <div class="bg-darkBg border border-cardBorder rounded-xl p-4"><b class="block text-white text-[11px] uppercase tracking-wider mb-1">Horde</b>Sayoc or Hanashi (Orgrimmar)<br>Ansekhwa (Thunder Bluff)</div>
+        </div>
+        <ul class="space-y-2.5 text-sm text-gray-300">
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-wowGold mt-1 shrink-0"></i><span><strong class="text-white">Not every capital teaches it.</strong> Ironforge and Undercity have no Staves trainer.</span></li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-wowGold mt-1 shrink-0"></i><span><strong class="text-white">Expect misses at first.</strong> A new weapon skill starts very low and goes up as you fight with the staff, so you'll miss a lot until it catches up.</span></li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-wowGold mt-1 shrink-0"></i><span><strong class="text-white">Already known:</strong> Priests start with one-handed maces and wands. Daggers also come from a Weapon Master.</span></li>
+        </ul>
+        <button onclick="switchTab('professions')" class="px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider border border-wowGold/50 text-wowGold hover:bg-wowGold hover:text-black transition">See every weapon trainer &rarr;</button>
+    </div>
+
     <div class="space-y-4" id="gear-db">
         <div class="flex flex-wrap items-center justify-between gap-3">
             <div class="flex flex-wrap gap-2 text-xs">
@@ -3387,7 +3399,7 @@ html.modal-open body{position:fixed;left:0;right:0;width:100%}
     <div class="border-b border-cardBorder pb-6">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-wowGold/10 border border-wowGold/30 text-wowGold text-xs font-bold uppercase tracking-wider mb-2"><i class="fa-solid fa-gift"></i> Community Giving</div>
         <h1 class="font-header text-3xl sm:text-4xl font-extrabold text-white">Forever Priests Toy Drive</h1>
-        <p class="text-gray-400 text-sm mt-2 max-w-3xl">This holiday season the Forever Priests community is collecting new toys for Toys for Tots. Donate on our official Toys for Tots virtual toy drive page. Your donation goes straight to Toys for Tots, and the drop-off photos go up right here.</p>
+        <p class="text-gray-400 text-sm mt-2 max-w-3xl">This holiday season the Forever Priests community is collecting new toys for Toys for Tots. Donate on our official Toys for Tots virtual toy drive page. Your donation goes straight to Toys for Tots.</p>
     </div>
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div class="lg:col-span-2 bg-cardBg border border-wowGold/40 rounded-2xl p-6 space-y-5 shadow-lg">
@@ -3401,13 +3413,9 @@ html.modal-open body{position:fixed;left:0;right:0;width:100%}
             <ol class="space-y-3 text-sm text-gray-300">
                 <li class="flex gap-3"><span class="td-n">1</span><span>Open our official Toys for Tots virtual toy drive page.</span></li>
                 <li class="flex gap-3"><span class="td-n">2</span><span>Donate any amount. It goes straight to Toys for Tots, never through this site or Lawrentiueus.</span></li>
-                <li class="flex gap-3"><span class="td-n">3</span><span>Toys for Tots turns it into toys for local kids. Lawrentiueus is dropping off toys too, with photos below.</span></li>
+                <li class="flex gap-3"><span class="td-n">3</span><span>Toys for Tots turns it into toys for local kids. Lawrentiueus has already sent toys and donated money online as well.</span></li>
             </ol>
         </div>
-    </div>
-    <div class="space-y-4">
-        <h2 class="font-header text-2xl font-bold text-white border-b border-cardBorder pb-2">Drop-off Photos</h2>
-        <div id="td-photos" class="td-photos"><p class="text-sm text-gray-400">Photos of the drop-offs will show up here once the toys go out.</p></div>
     </div>
     <p class="text-[11px] text-gray-500">An independent community drive run by Forever Priests. It isn't affiliated with or endorsed by Toys for Tots or the Marine Toys for Tots Foundation. Donations are made on Toys for Tots' own website.</p>
 </section>
@@ -4857,8 +4865,6 @@ if(location.protocol==='file:'){document.querySelectorAll('img[src^="/"]').forEa
   document.getElementById('td-status').textContent = d.status || (got >= goal ? 'Goal reached, thank you!' : '');
   const w = document.getElementById('td-wish'); if (d.driveUrl && /^https:\/\//.test(d.driveUrl)) { w.href = d.driveUrl; w.classList.remove('is-off'); w.querySelector('span').textContent = 'Donate to the toy drive'; }
   if (d.updated) document.getElementById('td-updated').textContent = 'Last updated ' + d.updated + '.';
-  const ph = Array.isArray(d.photos) ? d.photos.filter(p => p && p.src) : [];
-  if (ph.length) document.getElementById('td-photos').innerHTML = ph.map(p => `<figure><img src="${esc(p.src)}" alt="${esc(p.caption || 'Toy drive drop-off')}" loading="lazy">${p.caption ? `<figcaption>${esc(p.caption)}</figcaption>` : ''}</figure>`).join('');
  }
  const _sw = window.switchTab; window.switchTab = function(tab){ const r = _sw.apply(this, arguments); if (tab === 'toydrive') loadDrive(); return r; };
  if (location.pathname.replace(/\/+$/, '') === '/toy-drive') setTimeout(loadDrive, 50);
